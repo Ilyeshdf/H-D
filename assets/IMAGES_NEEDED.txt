@@ -1,0 +1,16 @@
+📸 IMAGES NEEDED FOR ABOUT SECTION
+
+Please add the following images to this folder:
+
+1. about-1.jpg - First Instagram photo (from https://www.instagram.com/ilyes_med_hdf/p/DIW38COomGx/)
+2. about-2.jpg - Second Instagram photo (from https://www.instagram.com/iryesu_uuuuu/p/DDyuuLbIXQy/)
+
+HOW TO ADD:
+-----------
+1. Go to your Instagram posts
+2. Download/screenshot the images
+3. Save them with the exact names above (about-1.jpg and about-2.jpg)
+4. Place them in this /assets folder
+5. Delete this instruction file when done
+
+The gallery section is already set up in your portfolio and will automatically display these images!
