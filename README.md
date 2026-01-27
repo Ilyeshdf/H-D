@@ -1,31 +1,83 @@
-# Portfolio - Mohamed Ilyes Haddef
+# H∆D Portfolio
 
-Modern, responsive portfolio with Google Fonts, dark/light theme, smooth animations, and accessible markup.
+Modern, responsive portfolio website for **Haddef Med Ilyes** - Creative Developer & Visual Engineer.
 
-## Run locally
+Built with **React**, **Tailwind CSS**, and **Framer Motion** for a stunning, premium user experience.
 
-Open `index.html` directly in your browser, or use a static server:
+🌐 **Live**: [Your deployment URL]
+
+## ✨ Features
+
+- 🎨 **Glassmorphism Design** - Modern frosted glass aesthetic
+- 🌈 **Rich Gradients** - Violet → Blue → Cyan color scheme
+- 🎭 **Smooth Animations** - Framer Motion powered transitions
+- 🎯 **3D Hover Effects** - Elevated cards with depth
+- ⚡ **Particle System** - Canvas-based floating particles
+- 📱 **Fully Responsive** - Mobile-first design
+- 🔗 **GitHub Integration** - Automatically fetches latest projects
+- 📧 **Contact Form** - With validation and feedback
+- ♿ **Accessible** - Semantic HTML and ARIA labels
+
+## 🚀 Quick Start
 
 ```bash
-npx serve .
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-## Customize
+## 📁 Project Structure
 
-- Replace profile placeholder in `index.html` and update texts.
-- Add real project links inside the Projects section.
-- Update social links in the footer.
+```
+portfolio/
+├── src/
+│   ├── components/        # React components
+│   ├── hooks/            # Custom React hooks
+│   ├── App.jsx           # Main app component
+│   └── index.css         # Global styles
+├── public/               # Static assets
+├── index.html           # HTML entry point
+└── package.json         # Dependencies
+```
 
-## Deploy
+## 🎨 Design System
 
-You can deploy on any static host (GitHub Pages, Netlify, Vercel):
+### Colors
+- **Primary**: Violet (#8b5cf6)
+- **Secondary**: Blue (#3b82f6)
+- **Accent**: Cyan (#06b6d4)
 
-- GitHub Pages: push the folder and enable Pages in repo settings.
-- Netlify: drag-and-drop the folder into the app.
-- Vercel: `vercel --prod` in this directory.
+### Typography
+- **Display**: Plus Jakarta Sans
+- **Body**: Inter
+- **Mono**: JetBrains Mono
 
-## Assets
+## 🛠️ Technologies
 
-Place favicon and images in `assets/`. A placeholder `favicon.svg` is included.
+- **React 18.3** - UI framework
+- **Vite 5.1** - Build tool
+- **Tailwind CSS 3.4** - Styling
+- **Framer Motion 11** - Animations
+- **GitHub API** - Project integration
 
+## 📧 Contact
 
+- **Email**: haddefilyes5@gmail.com
+- **Phone**: +213 775 409 966
+- **GitHub**: [@Ilyeshdf](https://github.com/Ilyeshdf)
+
+## 📝 License
+
+© 2026 H∆D — crafted with vision ⚡
+
+---
+
+Built with ❤️ using modern web technologies

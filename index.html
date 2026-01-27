@@ -1,222 +1,25 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>H∆D · Creative Developer & Visual Engineer</title>
-    <meta name="description" content="H∆D (Haddef Med Ilyes) - Creative Developer & Visual Engineer crafting futuristic digital experiences.">
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
-    <!-- Google Fonts: Sora + Poppins for futuristic aesthetic -->
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="H∆D (Haddef Med Ilyes) - Creative Developer & Visual Engineer crafting futuristic digital experiences." />
+    <title>H∆D · Creative Developer & Visual Engineer</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
 
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <!-- Scroll progress indicator -->
-    <div class="scroll-progress" id="scrollProgress"></div>
-    
-    <!-- Floating particles background -->
-    <div class="particles-bg" id="particlesBg"></div>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+</body>
 
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#home" aria-label="Go to home">
-          <span class="logo">H∆D</span>
-          <span class="brand-text">Haddef Med Ilyes</span>
-        </a>
-        <nav class="nav" aria-label="Primary">
-          <ul class="nav-list">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-
-    <main id="home">
-      <section class="hero section" aria-label="Hero">
-        <div class="container hero-container">
-          <div class="hero-content">
-            <div class="hero-glow"></div>
-            <h1 class="hero-title reveal-up">
-              <span class="logo-large">H∆D</span>
-              <span class="tagline">Creative Developer & Visual Engineer</span>
-            </h1>
-            <p class="hero-description reveal-up delay-1">
-              Transforming ideas into elegant digital experiences through innovative development and thoughtful design. Let's build something extraordinary together.
-            </p>
-            <div class="hero-actions reveal-up delay-2">
-              <a class="btn primary glow-btn" href="#projects">Explore Work</a>
-              <a class="btn ghost glow-btn" href="#contact">Get In Touch</a>
-            </div>
-          </div>
-          <div class="scroll-indicator reveal-up delay-3">
-            <div class="scroll-arrow">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <span class="scroll-text">Scroll to explore</span>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="section" aria-label="About">
-        <div class="container">
-          <div class="about-content">
-            <div class="about-text reveal-up">
-              <h2 class="section-title">About</h2>
-              <div class="profile-image">
-                <img src="assets/profile.png" alt="Haddef Med Ilyes" class="profile-photo">
-                <div class="profile-glow"></div>
-              </div>
-              <p class="about-description">
-                I'm Haddef Med Ilyes, a passionate creative developer and visual engineer dedicated to crafting exceptional digital experiences. 
-                With a strong foundation in modern web technologies and mobile development, I bring ideas to life through clean code and beautiful design.
-                My approach combines technical excellence with creative innovation, ensuring every project not only works flawlessly but also delights users.
-                Whether it's building responsive web applications with React and JavaScript or creating cross-platform mobile solutions with Flutter, 
-                I'm committed to delivering quality that exceeds expectations.
-              </p>
-              <div class="about-actions">
-                <a class="btn primary glow-btn" href="assets/cv.pdf" download>Download CV</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills" class="section" aria-label="Skills">
-        <div class="container">
-          <h2 class="section-title reveal-up">Skills</h2>
-          <div class="skills-grid">
-            <div class="skill-category reveal-up">
-              <h3 class="category-title">Frontend & Web</h3>
-              <div class="skill-cards">
-                <div class="skill-card">React</div>
-                <div class="skill-card">JavaScript</div>
-                <div class="skill-card">HTML5</div>
-                <div class="skill-card">CSS3</div>
-              </div>
-            </div>
-            <div class="skill-category reveal-up delay-1">
-              <h3 class="category-title">Flutter</h3>
-              <div class="skill-cards">
-                <div class="skill-card">Mobile Apps</div>
-                <div class="skill-card">Web Apps</div>
-                <div class="skill-card">Dart</div>
-                <div class="skill-card">Firebase</div>
-              </div>
-            </div>
-            <div class="skill-category reveal-up delay-2">
-              <h3 class="category-title">Backend & Cloud</h3>
-              <div class="skill-cards">
-                <div class="skill-card">Node.js</div>
-                <div class="skill-card">Supabase</div>
-                <div class="skill-card">Firebase</div>
-              </div>
-            </div>
-            <div class="skill-category reveal-up delay-3">
-              <h3 class="category-title">UI/UX Design</h3>
-              <div class="skill-cards">
-                <div class="skill-card">Figma</div>
-                <div class="skill-card">Adobe XD</div>
-                <div class="skill-card">Prototyping</div>
-                <div class="skill-card">Design Systems</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section alt" aria-label="Projects">
-        <div class="container">
-          <h2 class="section-title reveal-up">Projects</h2>
-          <div class="projects-grid" id="projectsGrid">
-            <!-- Projects will be loaded dynamically from Supabase -->
-            <div class="project-placeholder reveal-up">
-              <div class="project-card">
-                <div class="project-image">
-                  <div class="placeholder-img"></div>
-                </div>
-                <div class="project-content">
-                  <h3 class="project-title">Loading Projects...</h3>
-                  <p class="project-description">Fetching the latest work from the database.</p>
-                  <div class="project-actions">
-                    <a class="btn small glow-btn" href="#" target="_blank">View Project</a>
-                    <a class="btn small ghost glow-btn" href="#" target="_blank">Source</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section" aria-label="Contact">
-        <div class="container">
-          <div class="contact-content">
-            <div class="contact-info reveal-up">
-              <h2 class="section-title">Get In Touch</h2>
-              <p class="contact-description">
-                Have an exciting project in mind? Let's collaborate and create something amazing together. 
-                I'm always open to discussing new opportunities, creative ideas, or potential partnerships.
-              </p>
-              <div class="social-links">
-                <a href="https://github.com/Ilyeshdf" class="social-link" target="_blank" rel="noopener">
-                  <span class="social-icon">GitHub</span>
-                </a>
-                <a href="tel:+213775409966" class="social-link">
-                  <span class="social-icon">+213 775 409 966</span>
-                </a>
-                <a href="mailto:haddefilyes5@gmail.com" class="social-link">
-                  <span class="social-icon">haddefilyes5@gmail.com</span>
-                </a>
-              </div>
-            </div>
-            <form class="contact-form reveal-up delay-1" id="contactForm">
-              <div class="form-group">
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" placeholder="Your name" required>
-              </div>
-              <div class="form-group">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" placeholder="you@example.com" required>
-              </div>
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
-              </div>
-              <div class="form-actions">
-                <button class="btn primary glow-btn" type="submit">Send Message</button>
-              </div>
-              <div class="form-status" id="formStatus"></div>
-            </form>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>© <span id="year"></span> H∆D — crafted with vision ⚡</p>
-      </div>
-    </footer>
-
-    <!-- Back to top button -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-      <span>↑</span>
-    </button>
-
-    <script src="script.js"></script>
-  </body>
-  </html>
-
-
-
-
+</html>
